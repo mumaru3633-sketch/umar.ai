@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "UMAR AI website"
+git branch -M main
+git remote add origin https://github.com/mumaru3633-sketch/umar-ai.git
+git push -u origin main
